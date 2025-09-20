@@ -1,0 +1,16 @@
+:root {
+  --surface: #fcf9ee;
+  --surface-2: #ddc92a;
+  --surface-3: #e7d6c4;
+  --font-color: #141414;
+}
+
+*,*::before,*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--surface);
+}
